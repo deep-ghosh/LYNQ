@@ -224,7 +224,7 @@ Currency: MNT (Test Tokens)
 Deployer: 0xa025505514a057D9f7D9aA6992e0f30Fa5072071
 ```
 
-### 📊 Contract Architecture
+### Contract Architecture
 
 ```
 LoanPlatform (Main Entry Point)
