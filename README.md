@@ -107,35 +107,45 @@
 
 ---
 
-##  Features
+<div align="left">
 
-###  Core Features
-- **Wallet Authentication** - Sign-in with Ethereum wallet using EIP-4361 (SIWE)
-- **AI Credit Scoring** - ML-powered risk assessment with SHAP explainability
-- **Smart Contracts** - Audited Solidity contracts for loan and collateral management
-- **Multi-chain Support** - Mantle L2 (primary), Ethereum, Polygon testnets
-- **Real-time Notifications** - Telegram bot with webhooks for instant alerts
-- **Automated Settlement** - On-chain loan lifecycle management
+## Features
 
-###  Technical Stack
-- **Backend**: NestJS 10 with TypeScript
-- **Database**: Supabase PostgreSQL with Prisma ORM
-- **ML Service**: FastAPI on AWS EC2 with S3 model storage
-- **Smart Contracts**: Solidity 0.8.20 with Hardhat
-- **Job Queue**: BullMQ with Redis
-- **Deployment**: Railway (Backend), AWS (ML), Mantle (Contracts)
-- **Testing**: Jest, Supertest, Hardhat
+### Product Capabilities
 
-###  Advanced Features
-- **SHAP Explainability** - Understand why loans are approved/rejected
-- ** L2 Optimization** - 90% lower gas costs on Mantle Network
-- **Model Versioning** - A/B testing and rollback support via S3
-- ** Health Monitoring** - Comprehensive service health checks
-- ** Security** - ReentrancyGuard, Pausable, Access Control
-- ** Modular Architecture** - Easy to extend and maintain
+**Wallet Authentication:** Sign-in utilizing Ethereum wallet standard EIP-4361 (SIWE).
 
----
+**AI Credit Scoring:** Machine learning-powered risk assessment integrating SHAP explainability for transparent loan approval and rejection criteria.
 
+**On-Chain Loan Management:** Automated settlement and lifecycle execution via audited Solidity smart contracts.
+
+**Multi-Chain Infrastructure:** Primary deployment on Mantle L2 achieving significant gas cost reductions, supported by Ethereum and Polygon testnets.
+
+**Real-Time Notifications:** Telegram bot integration utilizing webhooks for instant operational alerts.
+
+### System Architecture & Security
+
+**Contract Security:** Baseline implementation of ReentrancyGuard, Pausable states, and strict Access Control.
+
+**Model Management:** Versioning infrastructure via S3 supporting A/B testing and algorithmic rollbacks.
+
+**Infrastructure Health:** Comprehensive telemetry and health monitoring across all service endpoints.
+
+**Modular Design:** Decoupled system components to isolate dependencies and facilitate maintenance.
+
+### Technical Stack
+
+| Component | Technology | Implementation Details |
+| :--- | :--- | :--- |
+| **Backend API** | NestJS 10, TypeScript | Core business logic and routing |
+| **Database** | Supabase PostgreSQL, Prisma ORM | Relational data persistence |
+| **Machine Learning** | FastAPI, AWS EC2, S3 | Model execution and versioned storage |
+| **Smart Contracts** | Solidity 0.8.20, Hardhat | On-chain logic and compilation |
+| **Asynchronous Jobs** | BullMQ, Redis | Message queuing and task processing |
+| **Deployment** | Railway, AWS, Mantle | Cloud and blockchain infrastructure |
+| **Testing Suite** | Jest, Supertest, Hardhat | Unit, integration, and contract validation |
+
+</div>
 
 
 ---
